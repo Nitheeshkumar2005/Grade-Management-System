@@ -1,0 +1,59 @@
+==============================
+GRADE MANAGEMENT SYSTEM
+Sample Input Data
+==============================
+
+Student 1
+------------------------------
+Roll Number : 101
+Name        : Nitheesh
+
+Marks
+Math        : 90
+Science     : 85
+English     : 92
+History     : 80
+Computer    : 95
+
+Average     : 88.40
+Highest     : 95
+Lowest      : 80
+Grade       : B
+
+==============================
+
+Student 2
+------------------------------
+Roll Number : 102
+Name        : Rahul
+
+Marks
+Math        : 70
+Science     : 75
+English     : 68
+History     : 72
+Computer    : 78
+
+Average     : 72.60
+Highest     : 78
+Lowest      : 68
+Grade       : C
+
+==============================
+
+Student 3
+------------------------------
+Roll Number : 103
+Name        : Priya
+
+Marks
+Math        : 98
+Science     : 96
+English     : 94
+History     : 97
+Computer    : 99
+
+Average     : 96.80
+Highest     : 99
+Lowest      : 94
+Grade       : A
